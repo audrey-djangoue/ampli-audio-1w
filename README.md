@@ -5,6 +5,17 @@
 > Projet académique, cours ELE8300 (Circuits analogiques avancés), Polytechnique Montréal (automne 2026)
 > Réalisé en équipe avec Angelo Ouedraogo
 
+<p align="center">
+  <img src="images/prototype-dessus.jpg" width="49%" alt="PCB assemblé, face dessus / assembled PCB, top side">
+  <img src="images/prototype-dessous.jpg" width="49%" alt="PCB assemblé, face dessous / assembled PCB, bottom side">
+</p>
+<p align="center">
+  <img src="images/prototype-dissipateurs.jpg" width="49%" alt="Dissipateurs et thermostat / heatsinks and thermostat">
+  <img src="images/prototype-dessus-angle.jpg" width="49%" alt="Vue en angle / angled view">
+</p>
+<p align="center"><em>Prototype assemblé sur le PCB rév. E. Sur la face dessous, on voit les fils de reprise de masse ajoutés pendant le déverminage.<br>
+Prototype assembled on PCB rev. E. The bottom side shows the ground rework wires added during debugging.</em></p>
+
 ---
 
 ## 🇫🇷 Français
@@ -50,6 +61,7 @@ Ampli Audio.SchDoc        Schéma
 Ampli Audio.PcbDoc        PCB (rév. F)
 Ampli Audio.OutJob        Configuration des sorties de fabrication
 productionFiles/          Gerber, perçage NC, placement, nomenclature
+images/                   Photos du prototype
 ```
 Note : la nomenclature exportée par Altium contient des valeurs génériques pour certains condensateurs (par exemple C10 = 470 pF sur la carte). Les valeurs vérifiées sont dans le rapport.
 
@@ -98,7 +110,7 @@ In simulation (ngspice), the selected revision gives 0.009% THD at 1 W, 11 µV o
 **Limitations.** The distortion measured with the oscilloscope (apparent THD of 0.35 to 0.7%) and the noise (measured over a 20 MHz bandwidth) cannot confirm the targets; a measurement with an audio analyzer is still needed. The 1 W output, frequency response and protection thresholds remain to be confirmed on the PCB.
 
 ### Repository contents
-Altium project (`.PrjPcb`), schematic (`.SchDoc`), PCB (`.PcbDoc`, rev. F), output job (`.OutJob`) and production files in `productionFiles/` (Gerber, NC drill, pick and place, BOM). Note: the Altium BOM export shows generic values for some capacitors; the verified values are in the report.
+Altium project (`.PrjPcb`), schematic (`.SchDoc`), PCB (`.PcbDoc`, rev. F), output job (`.OutJob`), production files in `productionFiles/` (Gerber, NC drill, pick and place, BOM) and prototype photos in `images/`. Note: the Altium BOM export shows generic values for some capacitors; the verified values are in the report.
 
 ### What I learned
 My introduction to building a complete analog board, from schematic to assembled board. Two lessons from debugging stood out: check the footprint of a heatsink-mounted part in its real mounting orientation, and check ground continuity on the bare board before assembly.
