@@ -1,0 +1,13 @@
+Output: Drill
+Type  : NC Drill
+From  : PCB Document [Ampli Audio.PcbDoc]
+   Generated File[Drill-RoundHoles.TXT]
+   Generated File[Drill-SlotHoles.TXT]
+   Generated File[Drill.LDP]
+   Generated File[Drill.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 11:40:34 On 03/12/2026

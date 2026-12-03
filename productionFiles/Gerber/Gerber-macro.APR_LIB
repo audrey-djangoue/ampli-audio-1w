@@ -1,0 +1,9 @@
+G04:AMPARAMS|DCode=42|XSize=2.4mm|YSize=4.6mm|CornerRadius=1.2mm|HoleSize=0mm|Usage=FLASHONLY|Rotation=180.000|XOffset=0mm|YOffset=0mm|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD42*
+21,1,2.4000,2.2000,0,0,180.0*
+21,1,0.0000,4.6000,0,0,180.0*
+1,1,2.4000,0.0000,1.1000*
+1,1,2.4000,0.0000,1.1000*
+1,1,2.4000,0.0000,-1.1000*
+1,1,2.4000,0.0000,-1.1000*
+%
