@@ -1,0 +1,367 @@
+[OutputJobFile]
+Version=1.0
+Caption=
+Description=
+VaultGUID=
+ItemGUID=
+ItemHRID=
+RevisionGUID=
+RevisionId=
+VaultHRID=
+AutoItemHRID=
+NextRevId=
+FolderGUID=
+LifeCycleDefinitionGUID=
+RevisionNamingSchemeGUID=
+
+[OutputGroup1]
+Name=Ampli Audio.OutJob
+Description=
+TargetOutputMedium=Publish To PDF
+VariantName=[No Variations]
+VariantScope=0
+CurrentConfigurationName=
+TargetPrinter=Virtual Printer
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputMedium1=Publish To PDF
+OutputMedium1_Type=Publish
+OutputMedium2=Publish To Web
+OutputMedium2_Type=PublishToWeb
+OutputMedium3=Generate Files
+OutputMedium3_Type=GeneratedFiles
+OutputMedium4=New Print Job
+OutputMedium4_Type=Printer
+OutputMedium4_Printer=Microsoft Print to PDF
+OutputMedium4_PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=Schematic Print
+OutputName1=Schematic
+OutputCategory1=Documentation
+OutputDocumentPath1=
+OutputVariantName1=
+OutputEnabled1=1
+OutputEnabled1_OutputMedium1=1
+OutputEnabled1_OutputMedium2=0
+OutputEnabled1_OutputMedium3=0
+OutputEnabled1_OutputMedium4=0
+OutputDefault1=0
+PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-4|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter
+Configuration1_Name1=OutputConfigurationParameter1
+Configuration1_Item1=Record=SchPrintView|ShowNoERC=True|ShowParamSet=True|ShowProbe=True|ShowBlanket=True|NoERCSymbolsToShow="Thin Cross","Thick Cross","Small Cross",Checkbox,Triangle|ShowNote=True|ShowNoteCollapsed=True|ShowOpenEnds=True|ExpandDesignator=True|ExpandNetLabel=False|ExpandPort=False|ExpandSheetNum=False|ExpandDocNum=False|PrintArea=0|PrintAreaRect.X1=0|PrintAreaRect.Y1=0|PrintAreaRect.X2=0|PrintAreaRect.Y2=0|DocumentPath=C:\Users\tchem\OneDrive\Bureau\Project ELE8300\Ampli Audio.SchDoc
+OutputType2=Pick Place
+OutputName2=Peak&Place
+OutputCategory2=Assembly
+OutputDocumentPath2=
+OutputVariantName2=
+OutputEnabled2=0
+OutputEnabled2_OutputMedium1=0
+OutputEnabled2_OutputMedium2=0
+OutputEnabled2_OutputMedium3=2
+OutputEnabled2_OutputMedium4=0
+OutputDefault2=0
+Configuration2_Name1=OutputConfigurationParameter1
+Configuration2_Item1=Record=PickPlaceView|Units=Imperial|GenerateCSVFormat=True|GenerateTextFormat=False|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|Filter= |FilterActive=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Value/Reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:119|Column#18=Name:ComponentLink3Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27|Column#19=Name:Inductance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:55|Column#20=Name:Operating Frequency(F) (Processor speed) (MHz),Fixed:False,Metric:False,Visible:False,Sort:None,Position:70|Column#21=Name:LatestRevisionNote,Fixed:False,Metric:False,Visible:False,Sort:None,Position:58|Column#22=Name:Value reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:118|Column#23=Name:partNo,Fixed:False,Metric:False,Visible:False,Sort:None,Position:80|Column#24=Name:SnapEDA_Link,Fixed:False,Metric:False,Visible:False,Sort:None,Position:93|Column#25=Name:Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:122|Column#26=Name:Leakage Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:59|Column#27=Name:ComponentLink4URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:30|Column#28=Name:Supplier 5,Fixed:False,Metric:False,Visible:False,Sort:None,Position:98|Column#29=Name:Branch Name,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16|Column#30=Name:Endurance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48|Column#31=Name:Packaging,Fixed:False,Metric:False,Visible:False,Sort:None,Position:77|Column#32=Name:Datasheet,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38|Column#33=Name:Supplier Part Number 6,Fixed:False,Metric:False,Visible:False,Sort:None,Position:108|Column#34=Name:Packing,Fixed:False,Metric:False,Visible:False,Sort:None,Position:78|Column#35=Name:ComponentLink3URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:28|Column#36=Name:CUI_purchase_URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36|Column#37=Name:CompType,Fixed:False,Metric:False,Visible:False,Sort:None,Position:31|Column#38=Name:Supplier 9,Fixed:False,Metric:False,Visible:False,Sort:None,Position:102|Column#39=Name:Supplier 1,Fixed:False,Metric:False,Visible:False,Sort:None,Position:94|Column#40=Name:Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:115|Column#41=Name:Dissipation Factor,Fixed:False,Metric:False,Visible:False,Sort:None,Position:46|Column#42=Name:Published,Fixed:False,Metric:False,Visible:False,Sort:None,Position:85|Column#43=Name:D/A Converter,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37|Column#44=Name:FLASH Size (Prog) (kB),Fixed:False,Metric:False,Visible:False,Sort:None,Position:51|Column#45=Name:Ripple Current max.,Fixed:False,Metric:False,Visible:False,Sort:None,Position:90|Column#46=Name:Model Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:64|Column#47=Name:Rated Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:89|Column#48=Name:URL_LINK,Fixed:False,Metric:False,Visible:False,Sort:None,Position:116|Column#49=Name:VCC Range,Fixed:False,Metric:False,Visible:False,Sort:None,Position:121|Column#50=Name:MF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:63|Column#51=Name:Size,Fixed:False,Metric:False,Visible:False,Sort:None,Position:92|Column#52=Name:RoHS,Fixed:False,Metric:False,Visible:False,Sort:None,Position:91|Column#53=Name:PartNumber,Fixed:False,Metric:False,Visible:False,Sort:None,Position:81|Column#54=Name:Code_IPC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19|Column#55=Name:ComponentLink4Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:29|Column#56=Name:ComponentLink2Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25|Column#57=Name:Supply Voltage(Vcc) max (V),Fixed:False,Metric:False,Visible:False,Sort:None,Position:112|Column#58=Name:Supplier Part Number 5,Fixed:False,Metric:False,Visible:False,Sort:None,Position:107|Column#59=Name:Supplier Part Number 8,Fixed:False,Metric:False,Visible:False,Sort:None,Position:110|Column#60=Name:Power Dissipation,Fixed:False,Metric:False,Visible:False,Sort:None,Position:83|Column#61=Name:Created Date,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35|Column#62=Name:Excepted,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49|Column#63=Name:PackageDescription,Fixed:False,Metric:False,Visible:False,Sort:None,Position:73|Column#64=Name:ComponentLink1URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23|Column#65=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:117|Column#66=Name:LatestRevisionDate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:57|Column#67=Name:PackageReference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:74|Column#68=Name:Publisher,Fixed:False,Metric:False,Visible:False,Sort:None,Position:87|Column#69=Name:Technical Reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:114|Column#70=Name:Function,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52|Column#71=Name:ComponentLink1Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22|Column#72=Name:PackageTopMarking,Fixed:False,Metric:False,Visible:False,Sort:None,Position:75|Column#73=Name:Withstanding Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:123|Column#74=Name:Supplier Part Number 3,Fixed:False,Metric:False,Visible:False,Sort:None,Position:105|Column#75=Name:Modele,Fixed:False,Metric:False,Visible:False,Sort:None,Position:65|Column#76=Name:Internal RAM Size (kB),Fixed:False,Metric:False,Visible:False,Sort:None,Position:56|Column#77=Name:Supply Voltage(Vcc) min (V),Fixed:False,Metric:False,Visible:False,Sort:None,Position:113|Column#78=Name:Diameter,Fixed:False,Metric:False,Visible:False,Sort:None,Position:41|Column#79=Name:Supplier 7,Fixed:False,Metric:False,Visible:False,Sort:None,Position:100|Column#80=Name:Core,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33|Column#81=Name:Length,Fixed:False,Metric:False,Visible:False,Sort:None,Position:60|Column#82=Name:Supplier 4,Fixed:False,Metric:False,Visible:False,Sort:None,Position:97|Column#83=Name:Supplier 8,Fixed:False,Metric:False,Visible:False,Sort:None,Position:101|Column#84=Name:Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:79|Column#85=Name:MP,Fixed:False,Metric:False,Visible:False,Sort:None,Position:67|Column#86=Name:Supplier Part Number 2,Fixed:False,Metric:False,Visible:False,Sort:None,Position:104|Column#87=Name:Exception,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50|Column#88=Name:NoPins,Fixed:False,Metric:False,Visible:False,Sort:None,Position:68|Column#89=Name:Capacitance Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18|Column#90=Name:Mounting Technology,Fixed:False,Metric:False,Visible:False,Sort:None,Position:66|Column#91=Name:Supplier Part Number 4,Fixed:False,Metric:False,Visible:False,Sort:None,Position:106|Column#92=Name:Created by,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34|Column#93=Name:ComponentLink1 Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21|Column#94=Name:Supplier Part Number 7,Fixed:False,Metric:False,Visible:False,Sort:None,Position:109|Column#95=Name:Working Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:124|Column#96=Name:Note,Fixed:False,Metric:False,Visible:False,Sort:None,Position:69|Column#97=Name:I/Os (High Current),Fixed:False,Metric:False,Visible:False,Sort:None,Position:54|Column#98=Name:Digi-Key_Purchase_URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45|Column#99=Name:High-Reliability,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53|Column#100=Name:Supplier Part Number 1,Fixed:False,Metric:False,Visible:False,Sort:None,Position:103|Column#101=Name:ComponentLink2URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26|Column#102=Name:Manufacturer,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61|Column#103=Name:Distributor,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47|Column#104=Name:DC Resistance max.,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40|Column#105=Name:Supplier 2,Fixed:False,Metric:False,Visible:False,Sort:None,Position:95|Column#106=Name:PowerWise,Fixed:False,Metric:False,Visible:False,Sort:None,Position:84|Column#107=Name:Code_JEDEC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20|Column#108=Name:Contact Resistance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:32|Column#109=Name:PinCount,Fixed:False,Metric:False,Visible:False,Sort:None,Position:82|Column#110=Name:Supplier 3,Fixed:False,Metric:False,Visible:False,Sort:None,Position:96|Column#111=Name:Supplier Part Number 9,Fixed:False,Metric:False,Visible:False,Sort:None,Position:111|Column#112=Name:Digi-Key Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43|Column#113=Name:Supplier 6,Fixed:False,Metric:False,Visible:False,Sort:None,Position:99|Column#114=Name:Rated Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:88|Column#115=Name:ComponentLink2 Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24|Column#116=Name:Capacitance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17|Column#117=Name:Value_Reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:120|Column#118=Name:Package,Fixed:False,Metric:False,Visible:False,Sort:None,Position:72|Column#119=Name:Dielectric,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42|Column#120=Name:Published Date,Fixed:False,Metric:False,Visible:False,Sort:None,Position:86|Column#121=Name:Digi-Key_Part_Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44|Column#122=Name:DatasheetVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39|Column#123=Name:PackageVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:76|Column#124=Name:Operating Temperature,Fixed:False,Metric:False,Visible:False,Sort:None,Position:71|Column#125=Name:Manufacturer Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:62
+OutputType3=Gerber
+OutputName3=Gerber
+OutputCategory3=Fabrication
+OutputDocumentPath3=
+OutputVariantName3=
+OutputEnabled3=0
+OutputEnabled3_OutputMedium1=0
+OutputEnabled3_OutputMedium2=0
+OutputEnabled3_OutputMedium3=4
+OutputEnabled3_OutputMedium4=0
+OutputDefault3=0
+Configuration3_Name1=OutputConfigurationParameter1
+Configuration3_Item1=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=200000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=True|GenerateDRCRulesFile=True|GenerateReliefShapes=True|GerberUnit=Metric|GerberUnit=Metric|IncludeUnconnectedMidLayerPads=False|LayerClassesMirror.Set= |LayerClassesPlot.Set= |LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MinusApertureTolerance=39|MinusApertureTolerance=39|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=4|NumberOfDecimals=4|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean,16973830~1,16973832~1,16973834~1,16777217~1,16777218~1,16777219~1,16842751~1,16973835~1,16973833~1,16973831~1,16908289~1,16973837~1|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=39|PlusApertureTolerance=39|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False
+OutputType4=NC Drill
+OutputName4=Drill
+OutputCategory4=Fabrication
+OutputDocumentPath4=
+OutputVariantName4=
+OutputEnabled4=0
+OutputEnabled4_OutputMedium1=0
+OutputEnabled4_OutputMedium2=0
+OutputEnabled4_OutputMedium3=5
+OutputEnabled4_OutputMedium4=0
+OutputDefault4=0
+Configuration4_Name1=OutputConfigurationParameter1
+Configuration4_Item1=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=False|NumberOfDecimals=2|NumberOfUnits=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=SuppressTrailingZeroes
+OutputType5=BOM_PartType
+OutputName5=BOM
+OutputCategory5=Report
+OutputDocumentPath5=
+OutputVariantName5=
+OutputEnabled5=0
+OutputEnabled5_OutputMedium1=0
+OutputEnabled5_OutputMedium2=0
+OutputEnabled5_OutputMedium3=0
+OutputEnabled5_OutputMedium4=0
+OutputDefault5=0
+PageOptions5=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-4|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter
+Configuration5_Name1=ColumnNameFormat
+Configuration5_Item1=CaptionAsName
+Configuration5_Name2=Filter
+Configuration5_Item2=545046300E5446696C74657257726170706572000D46696C7465722E416374697665090F46696C7465722E43726974657269610A04000000000000000000
+Configuration5_Name3=General
+Configuration5_Item3=OpenExported=False|AddToProject=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePCBData=False|IncludeVaultData=False|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=|BatchMode=5|FormWidth=942|FormHeight=661|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=<none>
+Configuration5_Name4=GroupOrder
+Configuration5_Item4=Comment=True|Footprint=True
+Configuration5_Name5=OutputConfigurationParameter1
+Configuration5_Item5=Record=BOMPrintView|ShowNoERC=True|ShowParamSet=True|ShowProbe=True|ExpandDesignator=True|ExpandNetLabel=False|ExpandPort=False|ExpandSheetNum=False|ExpandDocNum=False
+Configuration5_Name6=SortOrder
+Configuration5_Item6=Designator=Up|Comment=Up|Footprint=Up
+Configuration5_Name7=VisibleOrder
+Configuration5_Item7=Comment=156|Designator=89|Description=89|Footprint=89|LibRef=89|Quantity=88
+OutputType6=PCB Print
+OutputName6=PCB
+OutputCategory6=Documentation
+OutputDocumentPath6=
+OutputVariantName6=
+OutputEnabled6=0
+OutputEnabled6_OutputMedium1=0
+OutputEnabled6_OutputMedium2=0
+OutputEnabled6_OutputMedium3=0
+OutputEnabled6_OutputMedium4=0
+OutputDefault6=0
+PageOptions6=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-4|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter
+Configuration6_Name1=OutputConfigurationParameter1
+Configuration6_Item1=DesignatorDisplayMode=Physical|PrintArea=DesignExtent|PrintAreaLowerLeftCornerX=18960669|PrintAreaLowerLeftCornerY=4604646|PrintAreaUpperRightCornerX=67260669|PrintAreaUpperRightCornerY=75254646|Record=PcbPrintView
+Configuration6_Name2=OutputConfigurationParameter2
+Configuration6_Item2=IncludeBottomLayerComponents=True|IncludeMultiLayerComponents=True|IncludeTopLayerComponents=True|IncludeViewports=True|Index=0|Mirror=False|Name=ALL|PadNumberFontSize=14|Record=PcbPrintOut|ShowHoles=False|ShowPadNets=False|ShowPadNumbers=False|SubstituteFonts=True
+Configuration6_Name3=OutputConfigurationParameter3
+Configuration6_Item3=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopLayer|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name4=OutputConfigurationParameter4
+Configuration6_Item4=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MidLayer1|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name5=OutputConfigurationParameter5
+Configuration6_Item5=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MidLayer2|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name6=OutputConfigurationParameter6
+Configuration6_Item6=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomLayer|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name7=OutputConfigurationParameter7
+Configuration6_Item7=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical1|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name8=OutputConfigurationParameter8
+Configuration6_Item8=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MultiLayer|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name9=OutputConfigurationParameter9
+Configuration6_Item9=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopPaste|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name10=OutputConfigurationParameter10
+Configuration6_Item10=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopOverlay|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name11=OutputConfigurationParameter11
+Configuration6_Item11=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomSolder|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name12=OutputConfigurationParameter12
+Configuration6_Item12=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomOverlay|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name13=OutputConfigurationParameter13
+Configuration6_Item13=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomPaste|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name14=OutputConfigurationParameter14
+Configuration6_Item14=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopOverlay|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer
+Configuration6_Name15=OutputConfigurationParameter15
+Configuration6_Item15=IncludeBottomLayerComponents=True|IncludeMultiLayerComponents=True|IncludeTopLayerComponents=True|IncludeViewports=True|Index=1|Mirror=False|Name=Middle Print|PadNumberFontSize=14|Record=PcbPrintOut|ShowHoles=False|ShowPadNets=False|ShowPadNumbers=False|SubstituteFonts=True
+Configuration6_Name16=OutputConfigurationParameter16
+Configuration6_Item16=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MidLayer1|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name17=OutputConfigurationParameter17
+Configuration6_Item17=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MidLayer2|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name18=OutputConfigurationParameter18
+Configuration6_Item18=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical1|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name19=OutputConfigurationParameter19
+Configuration6_Item19=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=KeepOutLayer|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name20=OutputConfigurationParameter20
+Configuration6_Item20=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopOverlay|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name21=OutputConfigurationParameter21
+Configuration6_Item21=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopSolder|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name22=OutputConfigurationParameter22
+Configuration6_Item22=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomOverlay|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name23=OutputConfigurationParameter23
+Configuration6_Item23=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomSolder|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name24=OutputConfigurationParameter24
+Configuration6_Item24=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MultiLayer|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
+Configuration6_Name25=OutputConfigurationParameter25
+Configuration6_Item25=IncludeBottomLayerComponents=True|IncludeMultiLayerComponents=True|IncludeTopLayerComponents=True|IncludeViewports=True|Index=2|Mirror=True|Name=Bottom Print|PadNumberFontSize=14|Record=PcbPrintOut|ShowHoles=False|ShowPadNets=False|ShowPadNumbers=False|SubstituteFonts=True
+Configuration6_Name26=OutputConfigurationParameter26
+Configuration6_Item26=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomOverlay|Polygon=Full|PrintOutIndex=2|Record=PcbPrintLayer
+Configuration6_Name27=OutputConfigurationParameter27
+Configuration6_Item27=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=KeepOutLayer|Polygon=Full|PrintOutIndex=2|Record=PcbPrintLayer
+Configuration6_Name28=OutputConfigurationParameter28
+Configuration6_Item28=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MultiLayer|Polygon=Full|PrintOutIndex=2|Record=PcbPrintLayer
+Configuration6_Name29=OutputConfigurationParameter29
+Configuration6_Item29=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=BottomSolder|Polygon=Full|PrintOutIndex=2|Record=PcbPrintLayer
+Configuration6_Name30=OutputConfigurationParameter30
+Configuration6_Item30=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical1|Polygon=Full|PrintOutIndex=2|Record=PcbPrintLayer
+Configuration6_Name31=OutputConfigurationParameter31
+Configuration6_Item31=IncludeBottomLayerComponents=True|IncludeMultiLayerComponents=True|IncludeTopLayerComponents=True|IncludeViewports=True|Index=3|Mirror=False|Name=Top Print|PadNumberFontSize=14|Record=PcbPrintOut|ShowHoles=False|ShowPadNets=False|ShowPadNumbers=False|SubstituteFonts=True
+Configuration6_Name32=OutputConfigurationParameter32
+Configuration6_Item32=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopOverlay|Polygon=Full|PrintOutIndex=3|Record=PcbPrintLayer
+Configuration6_Name33=OutputConfigurationParameter33
+Configuration6_Item33=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=KeepOutLayer|Polygon=Full|PrintOutIndex=3|Record=PcbPrintLayer
+Configuration6_Name34=OutputConfigurationParameter34
+Configuration6_Item34=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=MultiLayer|Polygon=Full|PrintOutIndex=3|Record=PcbPrintLayer
+Configuration6_Name35=OutputConfigurationParameter35
+Configuration6_Item35=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopSolder|Polygon=Full|PrintOutIndex=3|Record=PcbPrintLayer
+Configuration6_Name36=OutputConfigurationParameter36
+Configuration6_Item36=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical1|Polygon=Full|PrintOutIndex=3|Record=PcbPrintLayer
+PcbPrintPreferences6=
+OutputType7=PCB 3D Print
+OutputName7=PCB Top 3D Print
+OutputCategory7=Documentation
+OutputDocumentPath7=
+OutputVariantName7=
+OutputEnabled7=0
+OutputEnabled7_OutputMedium1=0
+OutputEnabled7_OutputMedium2=0
+OutputEnabled7_OutputMedium3=0
+OutputEnabled7_OutputMedium4=0
+OutputDefault7=0
+PageOptions7=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=2.25|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+Configuration7_Name1=OutputConfigurationParameter1
+Configuration7_Item1=Record=Pcb3DPrintView|ResX=150|ResY=150|ViewX=51887302|ViewY=34404409|LookAtX=321962880|LookAtY=401761952|LookAtZ=-12729102|QuatX=-0.103956192731857|QuatY=0.111599169671535|QuatZ=-0.218745410442352|QuatW=0.96378892660141|Zoom=2.49386643455503E-5|UnitsPercent=True|UnitsDPI=True|LockResAspect=True|ViewConfigType=.config_3d|CustomCamera=True|ViewFromTop=True|ViewConfig=RECORD\3Board\2CFGALL.CONFIGURATIONKIND\33\2CFGALL.CONFIGURATIONDESC\3Enter%20description%20of%20new%20view%20configuration\2CFG3D.POSITIVETOPSOLDERMASK\3TRUE\2CFG3D.POSITIVEBOTTOMSOLDERMASK\3TRUE\2CFG3D.SHOWCOMPONENTBODIES\3SYSTEM\2CFG3D.SHOWCOMPONENTSTEPMODELS\3SYSTEM\2CFG3D.COMPONENTMODELPREFERENCE\30\2CFG3D.SHOWCOMPONENTSNAPMARKERS\3TRUE\2CFG3D.SHOWCOMPONENTAXES\3TRUE\2CFG3D.SHOWBOARDCORE\3TRUE\2CFG3D.SHOWBOARDPREPREG\3TRUE\2CFG3D.SHOWTOPSILKSCREEN\3TRUE\2CFG3D.SHOWBOTSILKSCREEN\3TRUE\2CFG3D.SHOWORIGINMARKER\3TRUE\2CFG3D.EYEDIST\32000\2CFG3D.SHOWCUTOUTS\3TRUE\2CFG3D.SHOWROUTETOOLPATH\3TRUE\2CFG3D.SHOWROOMS3D\3FALSE\2CFG3D.USESYSCOLORSFOR3D\3FALSE\2CFG3D.WORKSPACECOLOR\316777215\2CFG3D.BOARDCORECOLOR\30\2CFG3D.BOARDPREPREGCOLOR\30\2CFG3D.TOPSOLDERMASKCOLOR\33307556\2CFG3D.BOTSOLDERMASKCOLOR\33307556\2CFG3D.COPPERCOLOR\32402753\2CFG3D.TOPSILKSCREENCOLOR\316448250\2CFG3D.BOTSILKSCREENCOLOR\316448250\2CFG3D.WORKSPACELUMINANCEVARIATION\330\2CFG3D.WORKSPACECOLOROPACITY\31.000000\2CFG3D.BOARDCORECOLOROPACITY\30.500000\2CFG3D.BOARDPREPREGCOLOROPACITY\30.500000\2CFG3D.TOPSOLDERMASKCOLOROPACITY\30.600000\2CFG3D.BOTSOLDERMASKCOLOROPACITY\30.600000\2CFG3D.COPPERCOLOROPACITY\31.000000\2CFG3D.TOPSILKSCREENCOLOROPACITY\31.000000\2CFG3D.BOTSILKSCREENCOLOROPACITY\31.000000\2CFG3D.BOARDTHICKNESSSCALING\31.000000\2CFG3D.SHOWMECHANICALLAYERS\3FALSE\2CFG3D.MECHANICALLAYERSOPACITY\31.000000
+OutputType8=PCB 3D Print
+OutputName8=PCB Bottom 3D Print
+OutputCategory8=Documentation
+OutputDocumentPath8=
+OutputVariantName8=
+OutputEnabled8=0
+OutputEnabled8_OutputMedium1=0
+OutputEnabled8_OutputMedium2=0
+OutputEnabled8_OutputMedium3=0
+OutputEnabled8_OutputMedium4=0
+OutputDefault8=0
+PageOptions8=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=2.25|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+Configuration8_Name1=OutputConfigurationParameter1
+Configuration8_Item1=Record=Pcb3DPrintView|ResX=150|ResY=150|ViewX=51887703|ViewY=34404675|LookAtX=313680192|LookAtY=406543200|LookAtZ=16930176|QuatX=-0.130333319306374|QuatY=-0.972074329853058|QuatZ=0.0259335022419691|QuatW=-0.193421974778175|Zoom=2.49384715465772E-5|UnitsPercent=True|UnitsDPI=True|LockResAspect=True|ViewConfigType=.config_3d|CustomCamera=True|ViewFromTop=True|ViewConfig=
+OutputType9=Pick Place
+OutputName9=pick_and_place
+OutputCategory9=Assembly
+OutputDocumentPath9=
+OutputVariantName9=
+OutputEnabled9=0
+OutputEnabled9_OutputMedium1=0
+OutputEnabled9_OutputMedium2=0
+OutputEnabled9_OutputMedium3=3
+OutputEnabled9_OutputMedium4=0
+OutputDefault9=0
+Configuration9_Name1=OutputConfigurationParameter1
+Configuration9_Item1=Record=PickPlaceView|Units=Metric|GenerateCSVFormat=True|GenerateTextFormat=True|ShowUnits=True|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|Filter= |FilterActive=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:False,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:5|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:False,Sort:None,Position:7|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:2|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:3|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:Descending,SortIndex:0,Position:4|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:6|Column#9=Name:Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Value/Reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:109|Column#18=Name:ComponentLink3Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27|Column#19=Name:Inductance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:51|Column#20=Name:LatestRevisionNote,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53|Column#21=Name:Value reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:108|Column#22=Name:partNo,Fixed:False,Metric:False,Visible:False,Sort:None,Position:72|Column#23=Name:SnapEDA_Link,Fixed:False,Metric:False,Visible:False,Sort:None,Position:85|Column#24=Name:Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:112|Column#25=Name:Leakage Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54|Column#26=Name:ComponentLink4URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:30|Column#27=Name:Supplier 5,Fixed:False,Metric:False,Visible:False,Sort:None,Position:90|Column#28=Name:Branch Name,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16|Column#29=Name:Endurance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:46|Column#30=Name:Packaging,Fixed:False,Metric:False,Visible:False,Sort:None,Position:69|Column#31=Name:Datasheet,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36|Column#32=Name:Supplier Part Number 6,Fixed:False,Metric:False,Visible:False,Sort:None,Position:100|Column#33=Name:Packing,Fixed:False,Metric:False,Visible:False,Sort:None,Position:70|Column#34=Name:ComponentLink3URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:28|Column#35=Name:CUI_purchase_URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35|Column#36=Name:CompType,Fixed:False,Metric:False,Visible:False,Sort:None,Position:31|Column#37=Name:Supplier 9,Fixed:False,Metric:False,Visible:False,Sort:None,Position:94|Column#38=Name:Supplier 1,Fixed:False,Metric:False,Visible:False,Sort:None,Position:86|Column#39=Name:Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:105|Column#40=Name:Dissipation Factor,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44|Column#41=Name:Published,Fixed:False,Metric:False,Visible:False,Sort:None,Position:77|Column#42=Name:Ripple Current max.,Fixed:False,Metric:False,Visible:False,Sort:None,Position:82|Column#43=Name:Model Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:59|Column#44=Name:Rated Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:81|Column#45=Name:URL_LINK,Fixed:False,Metric:False,Visible:False,Sort:None,Position:106|Column#46=Name:VCC Range,Fixed:False,Metric:False,Visible:False,Sort:None,Position:111|Column#47=Name:MF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:58|Column#48=Name:Size,Fixed:False,Metric:False,Visible:False,Sort:None,Position:84|Column#49=Name:RoHS,Fixed:False,Metric:False,Visible:False,Sort:None,Position:83|Column#50=Name:PartNumber,Fixed:False,Metric:False,Visible:False,Sort:None,Position:73|Column#51=Name:Code_IPC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19|Column#52=Name:ComponentLink4Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:29|Column#53=Name:ComponentLink2Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25|Column#54=Name:Supplier Part Number 5,Fixed:False,Metric:False,Visible:False,Sort:None,Position:99|Column#55=Name:Supplier Part Number 8,Fixed:False,Metric:False,Visible:False,Sort:None,Position:102|Column#56=Name:Power Dissipation,Fixed:False,Metric:False,Visible:False,Sort:None,Position:75|Column#57=Name:Created Date,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34|Column#58=Name:Excepted,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47|Column#59=Name:PackageDescription,Fixed:False,Metric:False,Visible:False,Sort:None,Position:65|Column#60=Name:ComponentLink1URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23|Column#61=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:107|Column#62=Name:LatestRevisionDate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52|Column#63=Name:PackageReference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:66|Column#64=Name:Publisher,Fixed:False,Metric:False,Visible:False,Sort:None,Position:79|Column#65=Name:Technical Reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:104|Column#66=Name:Function,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49|Column#67=Name:ComponentLink1Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22|Column#68=Name:PackageTopMarking,Fixed:False,Metric:False,Visible:False,Sort:None,Position:67|Column#69=Name:Withstanding Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:113|Column#70=Name:Supplier Part Number 3,Fixed:False,Metric:False,Visible:False,Sort:None,Position:97|Column#71=Name:Diameter,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39|Column#72=Name:Supplier 7,Fixed:False,Metric:False,Visible:False,Sort:None,Position:92|Column#73=Name:Length,Fixed:False,Metric:False,Visible:False,Sort:None,Position:55|Column#74=Name:Supplier 4,Fixed:False,Metric:False,Visible:False,Sort:None,Position:89|Column#75=Name:Supplier 8,Fixed:False,Metric:False,Visible:False,Sort:None,Position:93|Column#76=Name:Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:71|Column#77=Name:MP,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61|Column#78=Name:Supplier Part Number 2,Fixed:False,Metric:False,Visible:False,Sort:None,Position:96|Column#79=Name:Exception,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48|Column#80=Name:NoPins,Fixed:False,Metric:False,Visible:False,Sort:None,Position:62|Column#81=Name:Capacitance Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18|Column#82=Name:Mounting Technology,Fixed:False,Metric:False,Visible:False,Sort:None,Position:60|Column#83=Name:Supplier Part Number 4,Fixed:False,Metric:False,Visible:False,Sort:None,Position:98|Column#84=Name:Created by,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33|Column#85=Name:ComponentLink1 Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21|Column#86=Name:Supplier Part Number 7,Fixed:False,Metric:False,Visible:False,Sort:None,Position:101|Column#87=Name:Working Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:114|Column#88=Name:Digi-Key_Purchase_URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43|Column#89=Name:High-Reliability,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50|Column#90=Name:Supplier Part Number 1,Fixed:False,Metric:False,Visible:False,Sort:None,Position:95|Column#91=Name:ComponentLink2URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26|Column#92=Name:Manufacturer,Fixed:False,Metric:False,Visible:False,Sort:None,Position:56|Column#93=Name:Distributor,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45|Column#94=Name:DC Resistance max.,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38|Column#95=Name:Supplier 2,Fixed:False,Metric:False,Visible:False,Sort:None,Position:87|Column#96=Name:PowerWise,Fixed:False,Metric:False,Visible:False,Sort:None,Position:76|Column#97=Name:Code_JEDEC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20|Column#98=Name:Contact Resistance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:32|Column#99=Name:PinCount,Fixed:False,Metric:False,Visible:False,Sort:None,Position:74|Column#100=Name:Supplier 3,Fixed:False,Metric:False,Visible:False,Sort:None,Position:88|Column#101=Name:Supplier Part Number 9,Fixed:False,Metric:False,Visible:False,Sort:None,Position:103|Column#102=Name:Digi-Key Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:41|Column#103=Name:Supplier 6,Fixed:False,Metric:False,Visible:False,Sort:None,Position:91|Column#104=Name:Rated Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:80|Column#105=Name:ComponentLink2 Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24|Column#106=Name:Capacitance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17|Column#107=Name:Value_Reference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:110|Column#108=Name:Package,Fixed:False,Metric:False,Visible:False,Sort:None,Position:64|Column#109=Name:Dielectric,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40|Column#110=Name:Published Date,Fixed:False,Metric:False,Visible:False,Sort:None,Position:78|Column#111=Name:Digi-Key_Part_Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42|Column#112=Name:DatasheetVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37|Column#113=Name:PackageVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:68|Column#114=Name:Operating Temperature,Fixed:False,Metric:False,Visible:False,Sort:None,Position:63|Column#115=Name:Manufacturer Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:57|Column#116=Name:Texas_Instruments-Purchase-URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:118|Column#117=Name:Availability,Fixed:False,Metric:False,Visible:False,Sort:None,Position:115|Column#118=Name:Price,Fixed:False,Metric:False,Visible:False,Sort:None,Position:116|Column#119=Name:Rerefence,Fixed:False,Metric:False,Visible:False,Sort:None,Position:117
+OutputType10=BOM_PartType
+OutputName10=Bill_of_Materials
+OutputCategory10=Report
+OutputDocumentPath10=
+OutputVariantName10=
+OutputEnabled10=0
+OutputEnabled10_OutputMedium1=0
+OutputEnabled10_OutputMedium2=0
+OutputEnabled10_OutputMedium3=1
+OutputEnabled10_OutputMedium4=0
+OutputDefault10=0
+PageOptions10=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+Configuration10_Name1=ColumnNameFormat
+Configuration10_Item1=CaptionAsName
+Configuration10_Name2=Filter
+Configuration10_Item2=545046300E5446696C74657257726170706572000D46696C7465722E416374697665090F46696C7465722E43726974657269610A04000000000000000000
+Configuration10_Name3=General
+Configuration10_Item3=OpenExported=False|AddToProject=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePCBData=False|IncludeVaultData=False|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=|BatchMode=5|FormWidth=942|FormHeight=661|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=<none>
+Configuration10_Name4=GroupOrder
+Configuration10_Item4=Comment=True|Footprint=True
+Configuration10_Name5=OutputConfigurationParameter1
+Configuration10_Item5=????
+Configuration10_Name6=PCBDocument
+Configuration10_Item6=FileName=Ultratrack.PcbDoc
+Configuration10_Name7=PCBDocument2
+Configuration10_Item7=FileName=[PCB Document 1]
+Configuration10_Name8=SortOrder
+Configuration10_Item8=Designator=Up|Comment=Up|Footprint=Up
+Configuration10_Name9=VisibleOrder
+Configuration10_Item9=Comment=261|Designator=31|Footprint=20
+OutputType11=Schematic Print
+OutputName11=Schematic Prints
+OutputCategory11=Documentation
+OutputDocumentPath11=
+OutputVariantName11=
+OutputEnabled11=0
+OutputEnabled11_OutputMedium1=0
+OutputEnabled11_OutputMedium2=0
+OutputEnabled11_OutputMedium3=0
+OutputEnabled11_OutputMedium4=0
+OutputDefault11=0
+PageOptions11=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+Configuration11_Name1=OutputConfigurationParameter1
+Configuration11_Item1=Record=SchPrintView|ShowNoERC=True|ShowParamSet=True|ShowProbe=True|ShowBlanket=True|NoERCSymbolsToShow="Thin Cross","Thick Cross","Small Cross",Checkbox,Triangle|ShowNote=True|ShowNoteCollapsed=True|ShowOpenEnds=True|ExpandDesignator=True|ExpandNetLabel=False|ExpandPort=False|ExpandSheetNum=False|ExpandDocNum=False|PrintArea=0|PrintAreaRect.X1=0|PrintAreaRect.Y1=0|PrintAreaRect.X2=0|PrintAreaRect.Y2=0
+
+[PublishSettings]
+OutputFilePath1=C:\Users\Public\Documents\Altium\Projects\ULTRATRACK\ISSUE 3\Project Outputs for Ultratrack\ProductionFiles\
+ReleaseManaged1=1
+OutputBasePath1=Project Outputs for Ampli Audio
+OutputPathMedia1=ProductionFiles
+OutputPathMediaValue1=ProductionFiles
+OutputPathOutputer1=
+OutputPathOutputerPrefix1=
+OutputPathOutputerValue1=
+OutputFileName1=SVN_USBIsolator
+OutputFileNameMulti1=
+UseOutputNameForMulti1=1
+OutputFileNameSpecial1=
+OpenOutput1=0
+PromptOverwrite1=1
+PublishMethod1=1
+ZoomLevel1=50
+FitSCHPrintSizeToDoc1=1
+FitPCBPrintSizeToDoc1=1
+GenerateNetsInfo1=1
+MarkPins1=1
+MarkNetLabels1=1
+MarkPortsId1=1
+GenerateTOC1=1
+ShowComponentParameters1=1
+GlobalBookmarks1=1
+PDFACompliance1=Disabled
+PDFVersion1=Default
+OutputFilePath2=D:\PCBWorkspace\SDT8Mk2\Project Outputs for MFLLP_issue2\
+ReleaseManaged2=0
+OutputBasePath2=Project Outputs for MFLLP_issue2
+OutputPathMedia2=
+OutputPathMediaValue2=
+OutputPathOutputer2=[Output Type]
+OutputPathOutputerPrefix2=
+OutputPathOutputerValue2=
+OutputFileName2=
+OutputFileNameMulti2=
+UseOutputNameForMulti2=1
+OutputFileNameSpecial2=
+OpenOutput2=1
+PromptOverwrite2=1
+PublishMethod2=2
+ZoomLevel2=50
+FitSCHPrintSizeToDoc2=1
+FitPCBPrintSizeToDoc2=1
+GenerateNetsInfo2=1
+MarkPins2=1
+MarkNetLabels2=1
+MarkPortsId2=1
+WebOutputMediumType2=FS
+OutputDirectory2=C:\PcbWorkspace\Altium Winter\SVN_ContactProbeBottom\Project Outputs for ContactProbeBOTTOM\WebOutput
+OutputFilePath3=C:\Users\Public\Documents\Altium\Projects\ULTRATRACK\ISSUE 2 ESP-WROOM-32 Principal\productionFiles\
+ReleaseManaged3=0
+OutputBasePath3=productionFiles\
+OutputPathMedia3=
+OutputPathMediaValue3=
+OutputPathOutputer3=[Output Type]
+OutputPathOutputerPrefix3=
+OutputPathOutputerValue3=
+OutputFileName3=
+OutputFileNameMulti3=
+UseOutputNameForMulti3=1
+OutputFileNameSpecial3=
+OpenOutput3=1
+
+[GeneratedFilesSettings]
+RelativeOutputPath1=C:\Users\Public\Documents\Altium\Projects\ULTRATRACK\ISSUE 3\Project Outputs for Ultratrack\ProductionFiles\
+OpenOutputs1=0
+RelativeOutputPath2=D:\PCBWorkspace\SDT8Mk2\Project Outputs for MFLLP_issue2\
+OpenOutputs2=1
+RelativeOutputPath3=C:\Users\Public\Documents\Altium\Projects\ULTRATRACK\ISSUE 2 ESP-WROOM-32 Principal\productionFiles\
+OpenOutputs3=1
+AddToProject3=1
+TimestampFolder3=0
+UseOutputName3=1
+OpenODBOutput3=0
+OpenGerberOutput3=0
+OpenNCDrillOutput3=0
+OpenIPCOutput3=0
+EnableReload3=0
+
