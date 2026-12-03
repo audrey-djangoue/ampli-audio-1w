@@ -5,8 +5,6 @@
 > Projet académique, cours ELE8300, Polytechnique Montréal (automne 2026)
 > Réalisé en équipe avec Angelo Ouedraogo
 
-![Photo du PCB assemblé](images/pcb-assemble.jpg)
-
 ---
 
 ## 🇫🇷 Français
@@ -28,14 +26,24 @@ Concevoir, fabriquer et tester un amplificateur audio mono de 1 W entièrement �
 | Bande passante (−3 dB) | _à compléter_ |
 | Rapport signal/bruit | _à compléter_ |
 
+### Composants principaux
+- **Étage de sortie** push-pull complémentaire TIP41C / TIP42C sur dissipateurs, avec drivers BCP56 / BCP53
+- **Polarisation** de l'étage de sortie par un transistor BD139
+- **Protections** : comparateurs LM339, relais Omron G5LE commandé par un MOSFET 2N7002, fusibles réarmables 1812L, LED d'état verte et rouge, bouton de réinitialisation
+- Carte **hybride** : la majorité des composants en CMS (0805, SOT-23, SOT-223), les composants de puissance en traversant (TO-220, TO-126, condensateurs radiaux)
+
 ### Contenu du dépôt
 ```
-schematique/   Schémas (PDF)
-pcb/           Fichiers Altium, Gerbers
-mesures/       Résultats de laboratoire
-images/        Photos du montage
-rapport/       Rapport de projet (PDF)
+Ampli Audio.PrjPcb        Projet Altium
+Ampli Audio.SchDoc        Schéma
+Ampli Audio.PcbDoc        PCB
+productionFiles/
+  Gerber/                 Fichiers de fabrication
+  NC Drill/               Fichiers de perçage
+  Pick Place/             Fichiers de placement des composants
+  BOM/                    Nomenclature (Bill of Materials)
 ```
+Le rapport de projet, les photos et les mesures seront ajoutés prochainement.
 
 ### Ce que j'ai appris
 Mon initiation à la conception complète d'une carte, du schéma jusqu'à la carte assemblée : choix des composants, routage dans Altium, soudure et mise au point sur banc de mesure.
@@ -63,6 +71,15 @@ Design, build and test a 1 W mono audio amplifier made entirely of discrete tran
 | THD | _to be completed_ |
 | Bandwidth (−3 dB) | _to be completed_ |
 | Signal-to-noise ratio | _to be completed_ |
+
+### Main components
+- **Output stage**: complementary TIP41C / TIP42C push-pull on heatsinks, with BCP56 / BCP53 drivers
+- **Output stage biasing** with a BD139 transistor
+- **Protections**: LM339 comparators, Omron G5LE relay driven by a 2N7002 MOSFET, 1812L resettable fuses, green and red status LEDs, reset button
+- **Hybrid** board: most parts are SMD (0805, SOT-23, SOT-223), power parts are through-hole (TO-220, TO-126, radial capacitors)
+
+### Repository contents
+Altium project (`.PrjPcb`), schematic (`.SchDoc`), PCB (`.PcbDoc`) and production files in `productionFiles/` (Gerber, NC drill, pick and place, BOM). The project report, photos and measurements will be added soon.
 
 ### What I learned
 My introduction to the full board design flow, from schematic to assembled board: component selection, routing in Altium, soldering and bench debugging.
